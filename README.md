@@ -61,12 +61,6 @@ Aplicación web desarrollada con Angular que permite explorar productos, realiza
 
 [Ver repositorio](https://github.com/brunoggd/mini-store-angular)
 
-### 🎮 The Abyss Files
-
-Videojuego 2D desarrollado con Pygame, con sistema de vidas, enemigos, escenarios, estados y múltiples finales.
-
-**Tecnologías:** Python y Pygame.
-
 ---
 
 ## 📂 Otros proyectos
