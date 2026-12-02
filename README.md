@@ -79,6 +79,8 @@ Aplicación web desarrollada con Angular que permite explorar productos, realiza
 
 - **GitHub:** [@brunoggd](https://github.com/brunoggd)
 - **Portfolio:** [brunoggd.github.io](https://brunoggd.github.io/)
+- **Email:** [brunobrunito048@gmail.com](mailto:brunobrunito048@gmail.com)
+- **LinkedIn:** [Bruno González](https://www.linkedin.com/in/bruno-gonzalez-58b815399)
 
 ---
 
