@@ -1,16 +1,91 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Bruno González
 
-<!--
-**brunoggd/brunoggd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Desarrollador en formación | Estudiante de Programación
 
-Here are some ideas to get you started:
+Estudiante de la **Tecnicatura Universitaria en Programación** de la Universidad Tecnológica Nacional (UTN).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me interesa el desarrollo de software, especialmente el desarrollo web, la programación backend y la creación de aplicaciones que resuelvan problemas reales.
+
+Me gusta aprender nuevas tecnologías, experimentar con diferentes herramientas y llevar mis conocimientos a proyectos prácticos.
+
+---
+
+## 🛠️ Tecnologías y herramientas
+
+**Lenguajes**
+- JavaScript
+- TypeScript
+- Python
+- HTML5
+- CSS3
+- SQL
+
+**Frameworks y librerías**
+- Angular
+- Node.js
+- Express
+- PyQt
+- Pygame
+
+**Bases de datos y herramientas**
+- MySQL
+- Git
+- GitHub
+- REST APIs
+
+---
+
+## 🚀 Proyectos destacados
+
+### 🎾 Gestor de Torneos de Tenis
+
+Aplicación web full-stack para la organización y administración de torneos de tenis, con gestión de participantes, sorteos, partidos y resultados.
+
+**Tecnologías:** Angular, TypeScript, Node.js, Express y MySQL.
+
+[Ver repositorio](https://github.com/brunoggd/proyecto-final-TUP-Bruno-Gonzalez)
+
+### 📋 Gestor de Tareas
+
+Aplicación de escritorio para administrar tareas con prioridades, calendario, persistencia de datos y personalización de temas.
+
+**Tecnologías:** Python, PyQt y MySQL.
+
+[Ver repositorio](https://github.com/brunoggd/gestor-de-tareas-pyqt)
+
+### 🛒 Mini Store
+
+Aplicación web desarrollada con Angular que permite explorar productos, realizar búsquedas y navegar mediante paginación.
+
+**Tecnologías:** Angular, TypeScript y DummyJSON API.
+
+[Ver repositorio](https://github.com/brunoggd/mini-store-angular)
+
+### 🎮 The Abyss Files
+
+Videojuego 2D desarrollado con Pygame, con sistema de vidas, enemigos, escenarios, estados y múltiples finales.
+
+**Tecnologías:** Python y Pygame.
+
+---
+
+## 📂 Otros proyectos
+
+- 📚 [Buscador de libros](https://github.com/brunoggd/buscador-de-libros) — JavaScript, Web Components y Open Library API.
+- 🎨 [Editor de botones avanzado](https://github.com/brunoggd/editor-boton-avanzado) — JavaScript y CSS.
+- 📝 [Aplicación de notas](https://github.com/brunoggd/app-notas-angular) — Angular y Beeceptor.
+- 🔵🟡 [Wiki de Boca Juniors](https://github.com/brunoggd/wiki-boca-juniors) — JavaScript y TheSportsDB API.
+- ⚽ [Buscador de jugadores](https://github.com/brunoggd/buscador-de-jugadores) — JavaScript y TheSportsDB API.
+- 🐍 [Ejercicios de Python](https://github.com/brunoggd/ejercicios-y-practicas-python) — Prácticas de lógica y fundamentos de programación.
+- 🎤 [Wiki de YSY A](https://github.com/brunoggd/wiki-ysy-a) — HTML y CSS.
+
+---
+
+## 📫 Contacto
+
+- **GitHub:** [@brunoggd](https://github.com/brunoggd)
+- **Portfolio:** [brunoggd.github.io](https://brunoggd.github.io/)
+
+---
+
+⭐ ¡Gracias por visitar mi perfil!
