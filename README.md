@@ -22,6 +22,7 @@ Me gusta aprender nuevas tecnologías, experimentar con diferentes herramientas 
 
 **Frameworks y librerías**
 - Angular
+- RxJS
 - Node.js
 - Express
 - PyQt
@@ -72,6 +73,7 @@ Aplicación web desarrollada con Angular que permite explorar productos, realiza
 - ⚽ [Buscador de jugadores](https://github.com/brunoggd/buscador-de-jugadores) — JavaScript y TheSportsDB API.
 - 🐍 [Ejercicios de Python](https://github.com/brunoggd/ejercicios-y-practicas-python) — Prácticas de lógica y fundamentos de programación.
 - 🎤 [Wiki de YSY A](https://github.com/brunoggd/wiki-ysy-a) — HTML y CSS.
+- 💿 [Reproductor de discos - YSY A](https://github.com/brunoggd/reproductor-discos-ysy-a) — Angular, TypeScript y RxJS (`BehaviorSubject`).
 
 ---
 
